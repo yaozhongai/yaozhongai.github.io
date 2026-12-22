@@ -134,7 +134,7 @@
 
     .hero {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) 140px;
+      grid-template-columns: minmax(0, 1fr) 200px;
       gap: 48px;
       align-items: center;
       padding: 32px 0 14px;
@@ -551,7 +551,8 @@
     #abilities {border-top:1px solid var(--line);padding-top:32px}
     @media(max-width:900px){
       .story {grid-template-columns:1fr;gap:24px;padding:26px 0}
-      .hero {grid-template-columns:1fr 110px;gap:16px}
+      .hero {grid-template-columns:minmax(0, 1fr) 148px;gap:16px}
+      .hero-portrait {max-width:none}
       .pair,.fair {height:clamp(220px,61vw,420px)}
       .story h2 {font-size:25px}
       small {display:block;margin:0;font-size:15px}
@@ -559,10 +560,16 @@
       .hero-summary,.copy>p:not(.eyebrow) {font-size:16px}
     }
     @media(max-width:560px){
-      .hero {display:block;position:relative;padding:24px 0}
-      .hero .eyebrow {max-width:58%;font-size:10px}
-      .hero-portrait {position:absolute;right:0;top:22px;width:90px}
-      .hero-summary {margin-top:24px}
+      .hero {
+        grid-template-columns: minmax(0, 1fr) 116px;
+        gap: 0 16px;
+        padding: 24px 0;
+      }
+      .hero > div {display:contents}
+      .hero .eyebrow {grid-area:1 / 1;align-self:end;font-size:10px}
+      .hero-title {grid-area:2 / 1;align-self:start}
+      .hero-portrait {grid-area:1 / 2 / 3}
+      .hero-summary {grid-area:3 / 1 / 4 / -1;margin-top:18px}
       dl {display:block} dt {margin-top:10px}
     }
   </style>
