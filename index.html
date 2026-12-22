@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="王耀中，AI 算法工程师，现就职于新石器，从事视觉 / VLM 方向。曾就职于京东，担任算法工程师。">
+  <meta name="description" content="王耀中，AI 算法工程师，现就职于新石器，从事无人配送车视觉感知与多模态算法研发。曾任京东算法工程师，专注于园区安全与仓储自动化。">
   <title>王耀中｜AI 算法工程师</title>
   <link rel="canonical" href="https://yaozhongai.github.io/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23123b5d'/%3E%3Ctext x='32' y='43' font-size='32' text-anchor='middle' fill='%23ffffff' font-family='PingFang SC, sans-serif'%3E%E7%8E%8B%3C/text%3E%3C/svg%3E">
@@ -530,6 +530,41 @@
       .work-cover { width: min(480px, 100%); }
       .footer-main { flex-direction: column; }
     }
+
+    .hero {padding:38px 0;scroll-margin-top:70px}
+    .hero-title {font-size:42px; margin:6px 0}
+    small {font-size:18px;font-weight:500;display:inline-block;margin-left:12px}
+    .hero-summary,.copy>p:not(.eyebrow) {font-size:17px;color:var(--text-secondary);max-width:40em;line-height:1.8;margin-top:12px}
+    .story {display:grid;grid-template-columns: .9fr 1.1fr;gap:5%;align-items:center;border-top:1px solid var(--line);padding:40px 0}
+    .story h2 {font-size:30px;color:var(--navy);margin:6px 0}
+    .story strong,dt {color:var(--teal-strong);font-weight:650}
+    dl {display:grid;grid-template-columns:auto 1fr;margin-top:20px;gap:12px 16px;font-size:15px;color:var(--text-secondary)}
+    .pair,.fair {display:grid;gap:9px;height:clamp(310px,29vw,365px);grid-template-columns:1.3fr 1fr;grid-template-rows:100%}
+    figure img {display:block;width:100%;height:100%;object-fit:cover;min-height:0;min-width:0;border-radius:9px}
+    .pair img:last-child {object-position:center top}
+    .pair {overflow:hidden}
+    .fair {grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+    .fair img:first-child {grid-row:span 2}
+    .fair img:last-child {object-position:center 39%}
+    figcaption {font-size:13px;color:var(--text-muted);margin-top:9px}
+    .work-links {margin-top:20px}
+    #abilities {border-top:1px solid var(--line);padding-top:32px}
+    @media(max-width:900px){
+      .story {grid-template-columns:1fr;gap:24px;padding:26px 0}
+      .hero {grid-template-columns:1fr 110px;gap:16px}
+      .pair,.fair {height:clamp(220px,61vw,420px)}
+      .story h2 {font-size:25px}
+      small {display:block;margin:0;font-size:15px}
+      .hero-title {font-size:32px}
+      .hero-summary,.copy>p:not(.eyebrow) {font-size:16px}
+    }
+    @media(max-width:560px){
+      .hero {display:block;position:relative;padding:24px 0}
+      .hero .eyebrow {max-width:58%;font-size:10px}
+      .hero-portrait {position:absolute;right:0;top:22px;width:90px}
+      .hero-summary {margin-top:24px}
+      dl {display:block} dt {margin-top:10px}
+    }
   </style>
 </head>
 <body>
@@ -539,8 +574,8 @@
       <div class="nav-right">
         <div class="nav-links">
           <a href="#experience">经历</a>
+          <a href="#work">WAIC</a>
           <a href="#abilities">能力</a>
-          <a href="#work">作品</a>
           <a href="#background">专利</a>
           <a href="#contact">联系</a>
         </div>
@@ -551,42 +586,46 @@
     <main>
       <header class="hero" id="top">
         <div>
-          <p class="eyebrow">COMPUTER VISION · VLM</p>
-          <h1 class="hero-title">王耀中 · AI 算法工程师</h1>
-          <p class="hero-summary">现就职于新石器，从事视觉 / VLM 方向。曾就职于京东，担任算法工程师。</p>
+          <p class="eyebrow">AI ENGINEER　 /　 COMPUTER VISION & VLM</p>
+          <h1 class="hero-title">王耀中 <small>新石器 · AI 算法工程师</small></h1>
+          <p class="hero-summary">现就职于新石器，从事无人配送车视觉感知与多模态算法研发。<br>曾任京东算法工程师，专注于园区安全与仓储自动化。</p>
         </div>
         <img class="hero-portrait" src="portrait.jpg" alt="王耀中" width="208" height="260">
       </header>
 
-      <section id="experience">
-        <div class="section-head">
-          <div>
-            <p class="section-kicker">EXPERIENCE</p>
-            <h2>工作经历</h2>
-          </div>
+      <section id="experience" class="story">
+        <div class="copy">
+          <p class="eyebrow">JD LOGISTICS　 /　 2022 — 2026</p>
+          <h2>京东</h2>
+          <p>负责物流园区与仓储设备的 AI 算法研发，涵盖视觉识别、多模态平台建设与设备故障诊断。</p>
+          <dl>
+            <dt>园区安全</dt><dd>开发车辆识别与作业行为检测模型，部署至园区边缘设备。</dd>
+            <dt>多模态平台</dt><dd>统一数据管理、模型评测与部署流程，缩短新场景的交付周期。</dd>
+            <dt>设备运维 Agent</dt><dd>整合设备状态、告警记录与历史工单，辅助工程师定位故障。</dd>
+          </dl>
         </div>
-
-        <div class="timeline">
-          <article class="timeline-entry">
-            <div class="timeline-head">
-              <span class="timeline-org">新石器</span>
-              <span class="timeline-role">算法工程师 · 视觉 / VLM</span>
-              <span class="timeline-date">2026.09 — 至今</span>
-            </div>
-            <p class="timeline-summary">从事视觉 / VLM 方向</p>
-          </article>
-
-          <article class="timeline-entry">
-            <div class="timeline-head">
-              <span class="timeline-org">京东</span>
-              <span class="timeline-role">算法工程师 · 视觉 / VLM / Agent</span>
-              <span class="timeline-date">2022.09 — 2026.07</span>
-            </div>
-            <p class="timeline-summary">负责物流园区与仓储与自动化设备方向的 AI 算法研发与交付，覆盖边缘视觉、多模态平台与设备运维 Agent。</p>
-          </article>
-        </div>
+        <figure>
+          <div class="pair"><img src="assets/jd-campus.jpg" alt="夜幕下的京东园区"><img src="assets/jd-frontline.jpg" alt="王耀中在京东支援一线期间留影"></div>
+          <figcaption>京东园区夜景　 /　 一线支援留影</figcaption>
+        </figure>
       </section>
-
+      <section id="work" class="story">
+        <div class="copy">
+          <p class="eyebrow">WAIC　 /　 2026.07</p>
+          <h2>OfferCheck · 求职信息核验</h2>
+          <strong>GMI Cloud 无界造物节 · AI Coding 赛道第三名</strong>
+          <p>独立设计并开发面向求职者的信息核验智能体，支持企业背景调查与岗位信息核实。</p>
+          <p>系统交叉比对多方信息，标注相互矛盾的说法，并列出每项结论的证据来源。</p>
+          <div class="work-links">
+              <a class="text-link" href="https://github.com/yaozhongai/OfferCheck" target="_blank" rel="noopener noreferrer">GitHub →</a>
+              <a class="text-link" href="https://mp.weixin.qq.com/s/is7EDeZdwdbLMM_nfn96IA" target="_blank" rel="noopener noreferrer">赛事结果 →</a>
+            </div>
+        </div>
+        <figure>
+          <div class="fair"><img src="assets/waic-presentation.jpg" alt="在 WAIC 展台介绍 OfferCheck"><img src="assets/waic-booth.jpg" alt="OfferCheck 项目展示"><img src="assets/waic-results.jpg" alt="AI Coding 赛道第三名获奖榜单"></div>
+          <figcaption>上海 · WAIC　 /　 项目路演与获奖公示</figcaption>
+        </figure>
+      </section>
       <section id="abilities">
         <div class="section-head">
           <div>
@@ -605,7 +644,7 @@
             <p>面向实时视频与边缘设备的推理链路优化和服务交付，关注延迟、资源约束与长期稳定性。</p>
           </article>
           <article class="ability-card">
-            <h3>数据闭环与模型迭代<span class="tool-inline">样本回流 · 评测集构建 · 回归验证 · 指标监控</span></h3>
+            <h3>数据飞轮和模型迭代<span class="tool-inline">样本回流 · 评测集构建 · 回归验证 · 指标监控</span></h3>
             <p>从样本回流、标注治理到评测集构建与回归验证，建立模型持续迭代的工程链路。</p>
           </article>
           <article class="ability-card">
@@ -613,30 +652,6 @@
             <p>结合业务场景落地大模型能力，覆盖检索增强、工具编排与执行可靠性设计。</p>
           </article>
         </div>
-      </section>
-
-      <section id="work">
-        <div class="section-head">
-          <div>
-            <p class="section-kicker">INDEPENDENT WORK</p>
-            <h2>独立作品</h2>
-          </div>
-        </div>
-
-        <article class="work-item">
-          <div class="work-body">
-            <span class="work-meta">独立设计与开发的 demo · GMI Cloud 无界造物节 AI Coding 赛道第三名</span>
-            <h3>OfferCheck</h3>
-            <p>面向具体求职机会开展多源调查和证据核验的 Agent。项目重点验证了工具调用、反证搜索、证据约束和可追溯输出如何共同降低模型的随意裁定。</p>
-            <div class="work-tags"><span>ReAct / Reflexion</span><span>Function Calling</span><span>Verifier</span><span>Trace / SSE</span></div>
-            <div class="work-links">
-              <a class="text-link" href="https://offercheck-4285069-1333978259.ap-shanghai.run.tcloudbase.com/" target="_blank" rel="noopener noreferrer">在线 Demo →</a>
-              <a class="text-link" href="https://github.com/yaozhongai/OfferCheck" target="_blank" rel="noopener noreferrer">GitHub →</a>
-              <a class="text-link" href="https://mp.weixin.qq.com/s/is7EDeZdwdbLMM_nfn96IA" target="_blank" rel="noopener noreferrer">赛事结果 →</a>
-            </div>
-          </div>
-          <img class="work-cover" src="offercheck-promo.png" alt="OfferCheck 产品界面：粘贴 Offer/JD 后 Agent 多源调查并给出证据链核验结论" loading="lazy">
-        </article>
       </section>
 
       <section id="background">
@@ -687,8 +702,8 @@
     <footer id="contact">
       <div class="footer-main">
         <div>
-          <h2 class="footer-title">保持联系</h2>
-          <p class="footer-copy">技术交流或项目讨论，欢迎联系。</p>
+          <h2 class="footer-title">联系方式</h2>
+          <p class="footer-copy">技术交流与项目合作</p>
         </div>
         <div class="footer-links">
           <a class="footer-link" href="https://github.com/yaozhongai" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -703,7 +718,7 @@
       </div>
       <div class="contact-panel" id="wechatPanel" hidden>
         <img class="wechat-qrcode" src="wechat-qrcode.png" alt="王耀中的微信二维码" loading="lazy">
-        <p class="wechat-note">扫码添加，请备注“个人主页 / 技术交流”。</p>
+        <p class="wechat-note">添加微信时请注明来意。</p>
       </div>
     </footer>
   </div>
